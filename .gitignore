@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+.venv/
+node_modules/
+# echte Projektdaten nie ins (öffentliche) Repo
+*.3d
+*.fdb
+*.FDB
+*.BBK
+*.SAB
