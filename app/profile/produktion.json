@@ -1,0 +1,19 @@
+{
+  "id": "produktion",
+  "titel": "Produktion",
+  "umfang": "baugruppe",
+  "einfaerben": "schicht",
+  "schichtfarben": {
+    "0": "#d9a066",
+    "1": "#a9c1d6",
+    "2": "#b9cf9c",
+    "-1": "#c7b3d9",
+    "-2": "#e3c38c",
+    "ohne": "#c3c8ce"
+  },
+  "attribute": ["Name", "Material", "Gruppe", "Untergruppe", "EDV-Code", "Kommentar", "*"],
+  "masse": "bauschritt",
+  "huelle_anzeigen": false,
+  "nicht_zugeordnete_anzeigen": true,
+  "start_ansicht": "referenzseite"
+}

@@ -1,0 +1,37 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  konverter:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: konverter
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e ".[test]" ruff
+      - run: ruff check .
+      - run: pytest -q
+      - name: Demo-Pakete in app/daten sind aktuell
+        run: |
+          python -m shb_konverter.demo /tmp/demo
+          for f in $(cd /tmp/demo && find . -name '*.glb'); do cmp /tmp/demo/$f ../app/daten/$f; done
+
+  app:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: JavaScript-Syntax prüfen
+        run: for f in app/js/*.js app/sw.js; do node --check "$f"; done
+      - name: JSON prüfen
+        run: for f in app/*.json app/profile/*.json app/manifest.webmanifest; do node -e "JSON.parse(require('fs').readFileSync('$f','utf8'))"; done

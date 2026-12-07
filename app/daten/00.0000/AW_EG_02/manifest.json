@@ -1,0 +1,758 @@
+{
+ "schema": "shb-fabrication/1",
+ "projekt": "00.0000",
+ "projekt_name": "Demo Rahmenbau",
+ "baugruppe": "AW_EG_02",
+ "bauuntergruppe": "EG",
+ "geschoss": "EG",
+ "reihenfolge": 2,
+ "huelle": "wall",
+ "lokales_system": {
+  "origin": [
+   6150.0,
+   59.0,
+   1300.0
+  ],
+  "xl": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "yl": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "zl": [
+   0.0,
+   1.0,
+   0.0
+  ]
+ },
+ "ursprung_mm": [
+  3850.0,
+  1340.0,
+  0.0
+ ],
+ "bauschritte": [
+  {
+   "id": 0,
+   "name": "Rahmen",
+   "schichten": [
+    0
+   ]
+  },
+  {
+   "id": 1,
+   "name": "Beplankung",
+   "schichten": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": 2,
+   "name": "Montagebrett",
+   "schichten": [
+    0,
+    1,
+    2
+   ]
+  }
+ ],
+ "elemente": [
+  {
+   "guid": "62e3779d-9fa2-5148-9787-5d694124e156",
+   "id": 1031,
+   "knoten": "62e3779d-9fa2-5148-9787-5d694124e156",
+   "art": "huelle",
+   "schicht": null,
+   "name": "Wandhülle",
+   "material": null,
+   "masse_mm": [
+    202.0,
+    2600.0,
+    3100.0
+   ],
+   "volumen_m3": 1.6281,
+   "gewicht_kg": null,
+   "farbe": 1,
+   "container": null,
+   "geometrie": "ok",
+   "attribute": {
+    "Name": "Wandhülle",
+    "Gruppe": "AW_EG_02",
+    "Untergruppe": "EG"
+   }
+  },
+  {
+   "guid": "cb2e041f-1436-5c38-8cfb-a827f8618a39",
+   "id": 1032,
+   "knoten": "cb2e041f-1436-5c38-8cfb-a827f8618a39",
+   "art": "bauteil",
+   "schicht": 0,
+   "name": "SCHWELLE",
+   "material": "C24",
+   "masse_mm": [
+    60.0,
+    160.0,
+    3100.0
+   ],
+   "volumen_m3": 0.0298,
+   "gewicht_kg": 15.2,
+   "farbe": 10,
+   "container": null,
+   "geometrie": "ok",
+   "attribute": {
+    "Name": "SCHWELLE",
+    "Gruppe": "AW_EG_02",
+    "Untergruppe": "EG",
+    "Material": "C24"
+   }
+  },
+  {
+   "guid": "30ece347-92fc-5162-9c91-f2b63eb719ba",
+   "id": 1033,
+   "knoten": "30ece347-92fc-5162-9c91-f2b63eb719ba",
+   "art": "bauteil",
+   "schicht": 0,
+   "name": "RÄHM",
+   "material": "C24",
+   "masse_mm": [
+    60.0,
+    160.0,
+    3100.0
+   ],
+   "volumen_m3": 0.0298,
+   "gewicht_kg": 15.2,
+   "farbe": 10,
+   "container": null,
+   "geometrie": "ok",
+   "attribute": {
+    "Name": "RÄHM",
+    "Gruppe": "AW_EG_02",
+    "Untergruppe": "EG",
+    "Material": "C24"
+   }
+  },
+  {
+   "guid": "604652ce-f2f7-58a0-b2e7-f44282c530e7",
+   "id": 1034,
+   "knoten": "604652ce-f2f7-58a0-b2e7-f44282c530e7",
+   "art": "bauteil",
+   "schicht": 0,
+   "name": "STÄNDER",
+   "material": "C24",
+   "masse_mm": [
+    60.0,
+    160.0,
+    2480.0
+   ],
+   "volumen_m3": 0.0238,
+   "gewicht_kg": 12.1,
+   "farbe": 10,
+   "container": null,
+   "geometrie": "ok",
+   "attribute": {
+    "Name": "STÄNDER",
+    "Gruppe": "AW_EG_02",
+    "Untergruppe": "EG",
+    "Material": "C24"
+   }
+  },
+  {
+   "guid": "da4b4dba-1ea5-5d0b-8ffd-caa745071867",
+   "id": 1035,
+   "knoten": "da4b4dba-1ea5-5d0b-8ffd-caa745071867",
+   "art": "bauteil",
+   "schicht": 0,
+   "name": "STÄNDER",
+   "material": "C24",
+   "masse_mm": [
+    60.0,
+    160.0,
+    2480.0
+   ],
+   "volumen_m3": 0.0238,
+   "gewicht_kg": 12.1,
+   "farbe": 10,
+   "container": null,
+   "geometrie": "ok",
+   "attribute": {
+    "Name": "STÄNDER",
+    "Gruppe": "AW_EG_02",
+    "Untergruppe": "EG",
+    "Material": "C24"
+   }
+  },
+  {
+   "guid": "a47080fe-cb71-5828-9f4e-4005e0d3f34d",
+   "id": 1036,
+   "knoten": "a47080fe-cb71-5828-9f4e-4005e0d3f34d",
+   "art": "bauteil",
+   "schicht": 0,
+   "name": "STÄNDER",
+   "material": "C24",
+   "masse_mm": [
+    60.0,
+    160.0,
+    2480.0
+   ],
+   "volumen_m3": 0.0238,
+   "gewicht_kg": 12.1,
+   "farbe": 10,
+   "container": null,
+   "geometrie": "ok",
+   "attribute": {
+    "Name": "STÄNDER",
+    "Gruppe": "AW_EG_02",
+    "Untergruppe": "EG",
+    "Material": "C24"
+   }
+  },
+  {
+   "guid": "a48766d1-360b-5a98-97f8-fa665f399214",
+   "id": 1037,
+   "knoten": "a48766d1-360b-5a98-97f8-fa665f399214",
+   "art": "bauteil",
+   "schicht": 0,
+   "name": "STÄNDER",
+   "material": "C24",
+   "masse_mm": [
+    60.0,
+    160.0,
+    2480.0
+   ],
+   "volumen_m3": 0.0238,
+   "gewicht_kg": 12.1,
+   "farbe": 10,
+   "container": null,
+   "geometrie": "ok",
+   "attribute": {
+    "Name": "STÄNDER",
+    "Gruppe": "AW_EG_02",
+    "Untergruppe": "EG",
+    "Material": "C24"
+   }
+  },
+  {
+   "guid": "f22075a1-e83a-5ae3-977b-616f094d0a98",
+   "id": 1038,
+   "knoten": "f22075a1-e83a-5ae3-977b-616f094d0a98",
+   "art": "bauteil",
+   "schicht": 0,
+   "name": "STÄNDER",
+   "material": "C24",
+   "masse_mm": [
+    60.0,
+    160.0,
+    2480.0
+   ],
+   "volumen_m3": 0.0238,
+   "gewicht_kg": 12.1,
+   "farbe": 10,
+   "container": null,
+   "geometrie": "ok",
+   "attribute": {
+    "Name": "STÄNDER",
+    "Gruppe": "AW_EG_02",
+    "Untergruppe": "EG",
+    "Material": "C24"
+   }
+  },
+  {
+   "guid": "0f4ee1c5-d6bf-5c2a-9498-a558d581b825",
+   "id": 1039,
+   "knoten": "0f4ee1c5-d6bf-5c2a-9498-a558d581b825",
+   "art": "bauteil",
+   "schicht": 0,
+   "name": "STÄNDER",
+   "material": "C24",
+   "masse_mm": [
+    60.0,
+    160.0,
+    2480.0
+   ],
+   "volumen_m3": 0.0238,
+   "gewicht_kg": 12.1,
+   "farbe": 10,
+   "container": null,
+   "geometrie": "ok",
+   "attribute": {
+    "Name": "STÄNDER",
+    "Gruppe": "AW_EG_02",
+    "Untergruppe": "EG",
+    "Material": "C24"
+   }
+  },
+  {
+   "guid": "6996e926-4e65-5c59-a6ca-dbce2f993190",
+   "id": 1040,
+   "knoten": "6996e926-4e65-5c59-a6ca-dbce2f993190",
+   "art": "bauteil",
+   "schicht": null,
+   "name": "DÄMMUNG",
+   "material": "Mineralwolle",
+   "masse_mm": [
+    160.0,
+    535.0,
+    2480.0
+   ],
+   "volumen_m3": 0.2123,
+   "gewicht_kg": 6.5,
+   "farbe": 3,
+   "container": null,
+   "geometrie": "ok",
+   "attribute": {
+    "Name": "DÄMMUNG",
+    "Gruppe": "AW_EG_02",
+    "Untergruppe": "EG",
+    "Material": "Mineralwolle"
+   }
+  },
+  {
+   "guid": "491c857a-39e7-5f76-bfd4-aaabbe3eaa3b",
+   "id": 1041,
+   "knoten": "491c857a-39e7-5f76-bfd4-aaabbe3eaa3b",
+   "art": "bauteil",
+   "schicht": null,
+   "name": "DÄMMUNG",
+   "material": "Mineralwolle",
+   "masse_mm": [
+    160.0,
+    565.0,
+    2480.0
+   ],
+   "volumen_m3": 0.2242,
+   "gewicht_kg": 6.9,
+   "farbe": 3,
+   "container": null,
+   "geometrie": "ok",
+   "attribute": {
+    "Name": "DÄMMUNG",
+    "Gruppe": "AW_EG_02",
+    "Untergruppe": "EG",
+    "Material": "Mineralwolle"
+   }
+  },
+  {
+   "guid": "d7c0869b-f7f5-51d9-bf4b-04b46166e75a",
+   "id": 1042,
+   "knoten": "d7c0869b-f7f5-51d9-bf4b-04b46166e75a",
+   "art": "bauteil",
+   "schicht": null,
+   "name": "DÄMMUNG",
+   "material": "Mineralwolle",
+   "masse_mm": [
+    160.0,
+    565.0,
+    2480.0
+   ],
+   "volumen_m3": 0.2242,
+   "gewicht_kg": 6.9,
+   "farbe": 3,
+   "container": null,
+   "geometrie": "ok",
+   "attribute": {
+    "Name": "DÄMMUNG",
+    "Gruppe": "AW_EG_02",
+    "Untergruppe": "EG",
+    "Material": "Mineralwolle"
+   }
+  },
+  {
+   "guid": "525b571e-34ee-5a83-af65-e2a694a8d95c",
+   "id": 1043,
+   "knoten": "525b571e-34ee-5a83-af65-e2a694a8d95c",
+   "art": "bauteil",
+   "schicht": null,
+   "name": "DÄMMUNG",
+   "material": "Mineralwolle",
+   "masse_mm": [
+    160.0,
+    565.0,
+    2480.0
+   ],
+   "volumen_m3": 0.2242,
+   "gewicht_kg": 6.9,
+   "farbe": 3,
+   "container": null,
+   "geometrie": "ok",
+   "attribute": {
+    "Name": "DÄMMUNG",
+    "Gruppe": "AW_EG_02",
+    "Untergruppe": "EG",
+    "Material": "Mineralwolle"
+   }
+  },
+  {
+   "guid": "7e4bd23a-7db1-5f07-8d1b-39725781ac3c",
+   "id": 1044,
+   "knoten": "7e4bd23a-7db1-5f07-8d1b-39725781ac3c",
+   "art": "bauteil",
+   "schicht": null,
+   "name": "DÄMMUNG",
+   "material": "Mineralwolle",
+   "masse_mm": [
+    160.0,
+    510.0,
+    2480.0
+   ],
+   "volumen_m3": 0.2024,
+   "gewicht_kg": 6.2,
+   "farbe": 3,
+   "container": null,
+   "geometrie": "ok",
+   "attribute": {
+    "Name": "DÄMMUNG",
+    "Gruppe": "AW_EG_02",
+    "Untergruppe": "EG",
+    "Material": "Mineralwolle"
+   }
+  },
+  {
+   "guid": "6a4335d0-9801-5793-b8a7-c482f2176347",
+   "id": 1045,
+   "knoten": "6a4335d0-9801-5793-b8a7-c482f2176347",
+   "art": "bauteil",
+   "schicht": 1,
+   "name": "BEPLANKUNG",
+   "material": "OSB 15",
+   "masse_mm": [
+    15.0,
+    1250.0,
+    2600.0
+   ],
+   "volumen_m3": 0.0488,
+   "gewicht_kg": 29.8,
+   "farbe": 9,
+   "container": null,
+   "geometrie": "ok",
+   "attribute": {
+    "Name": "BEPLANKUNG",
+    "Gruppe": "AW_EG_02",
+    "Untergruppe": "EG",
+    "Material": "OSB 15"
+   }
+  },
+  {
+   "guid": "1ba40c05-406b-51a3-a3a0-2011905ff90b",
+   "id": 1046,
+   "knoten": "1ba40c05-406b-51a3-a3a0-2011905ff90b",
+   "art": "bauteil",
+   "schicht": 1,
+   "name": "BEPLANKUNG",
+   "material": "OSB 15",
+   "masse_mm": [
+    15.0,
+    1250.0,
+    2600.0
+   ],
+   "volumen_m3": 0.0488,
+   "gewicht_kg": 29.8,
+   "farbe": 9,
+   "container": null,
+   "geometrie": "ok",
+   "attribute": {
+    "Name": "BEPLANKUNG",
+    "Gruppe": "AW_EG_02",
+    "Untergruppe": "EG",
+    "Material": "OSB 15"
+   }
+  },
+  {
+   "guid": "d619c7fd-deb0-5203-a887-c9201f72973d",
+   "id": 1047,
+   "knoten": "d619c7fd-deb0-5203-a887-c9201f72973d",
+   "art": "bauteil",
+   "schicht": 1,
+   "name": "BEPLANKUNG",
+   "material": "OSB 15",
+   "masse_mm": [
+    15.0,
+    600.0,
+    2600.0
+   ],
+   "volumen_m3": 0.0234,
+   "gewicht_kg": 14.3,
+   "farbe": 9,
+   "container": null,
+   "geometrie": "ok",
+   "attribute": {
+    "Name": "BEPLANKUNG",
+    "Gruppe": "AW_EG_02",
+    "Untergruppe": "EG",
+    "Material": "OSB 15"
+   }
+  },
+  {
+   "guid": "acd6f07f-f472-5fff-b2a3-5fbb683a0864",
+   "id": 1048,
+   "knoten": "acd6f07f-f472-5fff-b2a3-5fbb683a0864",
+   "art": "bauteil",
+   "schicht": 2,
+   "name": "MONTAGEBRETT",
+   "material": "Latte 27/120",
+   "masse_mm": [
+    27.0,
+    120.0,
+    3100.0
+   ],
+   "volumen_m3": 0.01,
+   "gewicht_kg": 5.1,
+   "farbe": 6,
+   "container": null,
+   "geometrie": "ok",
+   "attribute": {
+    "Name": "MONTAGEBRETT",
+    "Gruppe": "AW_EG_02",
+    "Untergruppe": "EG",
+    "Material": "Latte 27/120"
+   }
+  },
+  {
+   "guid": "7e09568f-dd1b-5a71-b7b8-5ff2bbfde59d",
+   "id": 1049,
+   "knoten": "7e09568f-dd1b-5a71-b7b8-5ff2bbfde59d",
+   "art": "bauteil",
+   "schicht": 2,
+   "name": "MONTAGEBRETT",
+   "material": "Latte 27/120",
+   "masse_mm": [
+    27.0,
+    120.0,
+    3100.0
+   ],
+   "volumen_m3": 0.01,
+   "gewicht_kg": 5.1,
+   "farbe": 6,
+   "container": null,
+   "geometrie": "ok",
+   "attribute": {
+    "Name": "MONTAGEBRETT",
+    "Gruppe": "AW_EG_02",
+    "Untergruppe": "EG",
+    "Material": "Latte 27/120"
+   }
+  },
+  {
+   "guid": "8cd45d85-de52-55ce-ac1e-f78ac77387f7",
+   "id": 1050,
+   "knoten": "8cd45d85-de52-55ce-ac1e-f78ac77387f7",
+   "art": "bauteil",
+   "schicht": 2,
+   "name": "MONTAGEBRETT",
+   "material": "Latte 27/120",
+   "masse_mm": [
+    27.0,
+    120.0,
+    3100.0
+   ],
+   "volumen_m3": 0.01,
+   "gewicht_kg": 5.1,
+   "farbe": 6,
+   "container": null,
+   "geometrie": "ok",
+   "attribute": {
+    "Name": "MONTAGEBRETT",
+    "Gruppe": "AW_EG_02",
+    "Untergruppe": "EG",
+    "Material": "Latte 27/120"
+   }
+  }
+ ],
+ "bemassungen": [
+  {
+   "guid": "51b70929-aeef-5529-8412-06180ddae581",
+   "id": 1051,
+   "bauschritt": 0,
+   "herkunft": "auto",
+   "punkte_mm": [
+    [
+     4600.0,
+     0.0,
+     2600.0
+    ],
+    [
+     5195.0,
+     0.0,
+     2600.0
+    ],
+    [
+     5820.0,
+     0.0,
+     2600.0
+    ],
+    [
+     6445.0,
+     0.0,
+     2600.0
+    ],
+    [
+     7070.0,
+     0.0,
+     2600.0
+    ],
+    [
+     7640.0,
+     0.0,
+     2600.0
+    ],
+    [
+     7700.0,
+     0.0,
+     2600.0
+    ]
+   ],
+   "xl": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "ebene_normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "abstand_mm": [
+    0.0,
+    0.0,
+    300.0
+   ],
+   "segmente_mm": [
+    595.0,
+    625.0,
+    625.0,
+    625.0,
+    570.0,
+    60.0
+   ],
+   "dezimalen": 0,
+   "total": false,
+   "texte": null
+  },
+  {
+   "guid": "95384647-664d-5259-8d42-2adcda9c00be",
+   "id": 1052,
+   "bauschritt": 1,
+   "herkunft": "auto",
+   "punkte_mm": [
+    [
+     4600.0,
+     -15.0,
+     2600.0
+    ],
+    [
+     5850.0,
+     -15.0,
+     2600.0
+    ],
+    [
+     7100.0,
+     -15.0,
+     2600.0
+    ],
+    [
+     7700.0,
+     -15.0,
+     2600.0
+    ]
+   ],
+   "xl": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "ebene_normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "abstand_mm": [
+    0.0,
+    0.0,
+    450.0
+   ],
+   "segmente_mm": [
+    1250.0,
+    1250.0,
+    600.0
+   ],
+   "dezimalen": 0,
+   "total": false,
+   "texte": null
+  },
+  {
+   "guid": "6d0d7428-6c60-5ade-8595-8927f649dfd5",
+   "id": 1053,
+   "bauschritt": 2,
+   "herkunft": "auto",
+   "punkte_mm": [
+    [
+     4600.0,
+     -42.0,
+     0.0
+    ],
+    [
+     4600.0,
+     -42.0,
+     400.0
+    ],
+    [
+     4600.0,
+     -42.0,
+     1300.0
+    ],
+    [
+     4600.0,
+     -42.0,
+     2200.0
+    ],
+    [
+     4600.0,
+     -42.0,
+     2600.0
+    ]
+   ],
+   "xl": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "ebene_normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "abstand_mm": [
+    -300.0,
+    0.0,
+    0.0
+   ],
+   "segmente_mm": [
+    400.0,
+    900.0,
+    900.0,
+    400.0
+   ],
+   "dezimalen": 0,
+   "total": false,
+   "texte": null
+  }
+ ],
+ "nicht_zugeordnet": [
+  "6996e926-4e65-5c59-a6ca-dbce2f993190",
+  "491c857a-39e7-5f76-bfd4-aaabbe3eaa3b",
+  "d7c0869b-f7f5-51d9-bf4b-04b46166e75a",
+  "525b571e-34ee-5a83-af65-e2a694a8d95c",
+  "7e4bd23a-7db1-5f07-8d1b-39725781ac3c"
+ ],
+ "gewicht_kg": 225.6,
+ "exportiert": "2026-12-07T10:00:00+01:00",
+ "quelle": {
+  "art": "demo",
+  "datei": null,
+  "cadwork": null
+ },
+ "konverter_version": "0.1.0"
+}

@@ -1,0 +1,51 @@
+{
+ "schema": "shb-projekt/1",
+ "projekt": "00.0000",
+ "projekt_name": "Demo Rahmenbau",
+ "baugruppen": [
+  {
+   "baugruppe": "AW_EG_01",
+   "pfad": "AW_EG_01",
+   "geschoss": "EG",
+   "reihenfolge": 1,
+   "huelle": "wall",
+   "bauteile": 26,
+   "bemassungen": 3,
+   "gewicht_kg": 330.7,
+   "exportiert": "2026-12-07T10:00:00+01:00"
+  },
+  {
+   "baugruppe": "AW_EG_02",
+   "pfad": "AW_EG_02",
+   "geschoss": "EG",
+   "reihenfolge": 2,
+   "huelle": "wall",
+   "bauteile": 19,
+   "bemassungen": 3,
+   "gewicht_kg": 225.6,
+   "exportiert": "2026-12-07T10:00:00+01:00"
+  },
+  {
+   "baugruppe": "DE_EG_03",
+   "pfad": "DE_EG_03",
+   "geschoss": "EG",
+   "reihenfolge": 3,
+   "huelle": "floor",
+   "bauteile": 6,
+   "bemassungen": 0,
+   "gewicht_kg": 781.8,
+   "exportiert": "2026-12-07T10:00:00+01:00"
+  },
+  {
+   "baugruppe": "AW_OG_04",
+   "pfad": "AW_OG_04",
+   "geschoss": "OG",
+   "reihenfolge": 4,
+   "huelle": "wall",
+   "bauteile": 26,
+   "bemassungen": 3,
+   "gewicht_kg": 330.7,
+   "exportiert": "2026-12-07T10:00:00+01:00"
+  }
+ ]
+}
