@@ -1,0 +1,17 @@
+{
+  "id": "montage",
+  "titel": "Montage",
+  "umfang": "projekt",
+  "farben": {
+    "montiert": "#a3aab2",
+    "naechstes": "#00a862",
+    "offen": "#d9a066",
+    "auswahl": "#1f6feb"
+  },
+  "offene_anzeigen": "transparent",
+  "masse": "keine",
+  "masse_kennung": "montage",
+  "huelle_anzeigen": false,
+  "stueckliste": true,
+  "start_ansicht": "3d"
+}

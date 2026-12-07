@@ -1,0 +1,249 @@
+{
+ "schema": "shb-fabrication/1",
+ "projekt": "00.0000",
+ "projekt_name": "Demo Rahmenbau",
+ "baugruppe": "DE_EG_03",
+ "bauuntergruppe": "EG",
+ "geschoss": "EG",
+ "reihenfolge": 3,
+ "huelle": "floor",
+ "lokales_system": {
+  "origin": [
+   3850.0,
+   1340.0,
+   2731.0
+  ],
+  "xl": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "yl": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "zl": [
+   0.0,
+   0.0,
+   1.0
+  ]
+ },
+ "ursprung_mm": [
+  3850.0,
+  1340.0,
+  0.0
+ ],
+ "bauschritte": [
+  {
+   "id": 0,
+   "name": "Rahmen",
+   "schichten": [
+    0
+   ]
+  },
+  {
+   "id": 1,
+   "name": "Beplankung",
+   "schichten": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": 2,
+   "name": "Montagebrett",
+   "schichten": [
+    0,
+    1,
+    2
+   ]
+  }
+ ],
+ "elemente": [
+  {
+   "guid": "c38c97c1-6424-5bdf-85bd-00707229fdbe",
+   "id": 1054,
+   "knoten": "c38c97c1-6424-5bdf-85bd-00707229fdbe",
+   "art": "huelle",
+   "schicht": null,
+   "name": "Deckenhülle",
+   "material": null,
+   "masse_mm": [
+    262.0,
+    3000.0,
+    7700.0
+   ],
+   "volumen_m3": 6.0522,
+   "gewicht_kg": null,
+   "farbe": 1,
+   "container": null,
+   "geometrie": "ok",
+   "attribute": {
+    "Name": "Deckenhülle",
+    "Gruppe": "DE_EG_03",
+    "Untergruppe": "EG"
+   }
+  },
+  {
+   "guid": "500cf17c-46cf-5169-abd5-9eb6ead5a493",
+   "id": 1055,
+   "knoten": "500cf17c-46cf-5169-abd5-9eb6ead5a493",
+   "art": "bauteil",
+   "schicht": 0,
+   "name": "BALKEN",
+   "material": "C24",
+   "masse_mm": [
+    100.0,
+    240.0,
+    7700.0
+   ],
+   "volumen_m3": 0.1848,
+   "gewicht_kg": 94.2,
+   "farbe": 10,
+   "container": null,
+   "geometrie": "ok",
+   "attribute": {
+    "Name": "BALKEN",
+    "Gruppe": "DE_EG_03",
+    "Untergruppe": "EG",
+    "Material": "C24"
+   }
+  },
+  {
+   "guid": "13fe744b-a653-5d39-86f4-fbb16c0df9c9",
+   "id": 1056,
+   "knoten": "13fe744b-a653-5d39-86f4-fbb16c0df9c9",
+   "art": "bauteil",
+   "schicht": 0,
+   "name": "BALKEN",
+   "material": "C24",
+   "masse_mm": [
+    100.0,
+    240.0,
+    7700.0
+   ],
+   "volumen_m3": 0.1848,
+   "gewicht_kg": 94.2,
+   "farbe": 10,
+   "container": null,
+   "geometrie": "ok",
+   "attribute": {
+    "Name": "BALKEN",
+    "Gruppe": "DE_EG_03",
+    "Untergruppe": "EG",
+    "Material": "C24"
+   }
+  },
+  {
+   "guid": "e94556e5-87e9-5882-905e-cd58cd0648cf",
+   "id": 1057,
+   "knoten": "e94556e5-87e9-5882-905e-cd58cd0648cf",
+   "art": "bauteil",
+   "schicht": 0,
+   "name": "BALKEN",
+   "material": "C24",
+   "masse_mm": [
+    100.0,
+    240.0,
+    7700.0
+   ],
+   "volumen_m3": 0.1848,
+   "gewicht_kg": 94.2,
+   "farbe": 10,
+   "container": null,
+   "geometrie": "ok",
+   "attribute": {
+    "Name": "BALKEN",
+    "Gruppe": "DE_EG_03",
+    "Untergruppe": "EG",
+    "Material": "C24"
+   }
+  },
+  {
+   "guid": "c8dee6a1-3016-5638-8ed4-00deb05c55dc",
+   "id": 1058,
+   "knoten": "c8dee6a1-3016-5638-8ed4-00deb05c55dc",
+   "art": "bauteil",
+   "schicht": 0,
+   "name": "BALKEN",
+   "material": "C24",
+   "masse_mm": [
+    100.0,
+    240.0,
+    7700.0
+   ],
+   "volumen_m3": 0.1848,
+   "gewicht_kg": 94.2,
+   "farbe": 10,
+   "container": null,
+   "geometrie": "ok",
+   "attribute": {
+    "Name": "BALKEN",
+    "Gruppe": "DE_EG_03",
+    "Untergruppe": "EG",
+    "Material": "C24"
+   }
+  },
+  {
+   "guid": "0f3d72d5-6c79-5999-af64-5670cfc43c97",
+   "id": 1059,
+   "knoten": "0f3d72d5-6c79-5999-af64-5670cfc43c97",
+   "art": "bauteil",
+   "schicht": 0,
+   "name": "BALKEN",
+   "material": "C24",
+   "masse_mm": [
+    100.0,
+    240.0,
+    7700.0
+   ],
+   "volumen_m3": 0.1848,
+   "gewicht_kg": 94.2,
+   "farbe": 10,
+   "container": null,
+   "geometrie": "ok",
+   "attribute": {
+    "Name": "BALKEN",
+    "Gruppe": "DE_EG_03",
+    "Untergruppe": "EG",
+    "Material": "C24"
+   }
+  },
+  {
+   "guid": "24f50d9c-4061-50cb-a554-f6f5072b18a9",
+   "id": 1060,
+   "knoten": "24f50d9c-4061-50cb-a554-f6f5072b18a9",
+   "art": "bauteil",
+   "schicht": 1,
+   "name": "BEPLANKUNG",
+   "material": "OSB 22",
+   "masse_mm": [
+    22.0,
+    3000.0,
+    7700.0
+   ],
+   "volumen_m3": 0.5082,
+   "gewicht_kg": 310.8,
+   "farbe": 9,
+   "container": null,
+   "geometrie": "ok",
+   "attribute": {
+    "Name": "BEPLANKUNG",
+    "Gruppe": "DE_EG_03",
+    "Untergruppe": "EG",
+    "Material": "OSB 22"
+   }
+  }
+ ],
+ "bemassungen": [],
+ "nicht_zugeordnet": [],
+ "gewicht_kg": 781.8,
+ "exportiert": "2026-12-07T10:00:00+01:00",
+ "quelle": {
+  "art": "demo",
+  "datei": null,
+  "cadwork": null
+ },
+ "konverter_version": "0.1.0"
+}

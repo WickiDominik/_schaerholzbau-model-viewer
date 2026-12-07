@@ -1,0 +1,24 @@
+{
+  "_hinweis": "Zuordnung Schicht -> Elementnamen. Wird nur verwendet, wenn ein Bauteil keinen Elementbau-Layer hat. Vergleich ohne Gross-/Kleinschreibung. Ausgangslage: Dfab-Profil 'schaerholzbau standard'.",
+  "prefer_prefab_layer": true,
+  "names_by_layer": {
+    "0": [
+      "BALKEN",
+      "BRÜSTUNGSRIEGEL",
+      "RÄHM",
+      "SCHWELLE",
+      "STURZ",
+      "TRÄGER",
+      "Wandhülle",
+      "STÄNDER",
+      "WECHSEL"
+    ],
+    "1": [
+      "BEPLANKUNG"
+    ],
+    "2": [
+      "MONTAGEBRETT"
+    ]
+  },
+  "_hinweis_konverter": "Kopie aus _schaerholzbau-fabrication. Für .3d-Dateien ohne Elementbau-Layer um STÄNDER und WECHSEL ergänzt (in Fabrication liefert der Elementbau-Layer diese Zuordnung)."
+}

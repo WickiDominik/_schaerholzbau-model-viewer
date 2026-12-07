@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#111418">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="3D-Viewer">
+  <title>schaerholzbau 3D-Viewer</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="stylesheet" href="css/app.css">
+  <script type="importmap">{ "imports": { "three": "./vendor/three/three.bundle.js" } }</script>
+</head>
+<body>
+  <div class="app">
+    <header>
+      <button class="btn" id="zurueck" hidden aria-label="Zurück">‹ Zurück</button>
+      <h1 id="titel">3D-Viewer</h1>
+      <div class="sub" id="sub"></div>
+      <span class="net" id="net"></span>
+    </header>
+    <div id="inhalt" style="min-height:0;display:grid"></div>
+  </div>
+  <noscript>Diese App braucht JavaScript.</noscript>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

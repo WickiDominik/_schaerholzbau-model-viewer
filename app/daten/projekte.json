@@ -1,0 +1,12 @@
+{
+ "schema": "shb-ablage/1",
+ "projekte": [
+  {
+   "projekt": "00.0000",
+   "projekt_name": "Demo Rahmenbau",
+   "pfad": "00.0000",
+   "baugruppen": 4,
+   "aktualisiert": "2026-12-07T10:00:00+01:00"
+  }
+ ]
+}
